@@ -7,9 +7,8 @@ Sample sources:
 - FluidR3 (Frank Wen)
 - RIM 8100 (William Borges dos Santos)
 - SumterVox 3.0/3.3 (Roe_2012, gtrxAC, Romphonix Club)
-- Scratch 3.0 (MIT Media Lab)
-- MediaTek MT6276 (William Borges dos Santos)
 - GeneralUser GS (S. Christian Collins)
+- MediaTek MT6276 (William Borges dos Santos)
 - LiteGM (Caed)
 - SONiVOX EAS (William Borges dos Santos)
 - Nintendo 64 (Roxie)
@@ -43,6 +42,7 @@ Sample sources:
 - Super Princess Peach (Akira Fujiwara)
 - Mario Kart: Super Circuit (RunTheCoins)
 - Airfont 340 (Milton Paredes)
+- Airfont 330 (Milton Paredes)
 
 FORMERLY:
 - HiDef (stgiga)
@@ -51,4 +51,4 @@ FORMERLY:
 - Nokia 5140i (whoever uploaded this on Musical Artifacts; credited as simply "Nokia")
 - Creative 8MBGM (E-mu, Creative Labs)
 - Hyper-VSC (unknown)
-- Airfont 330 (Milton Paredes)
+- Scratch 3.0 (MIT Media Lab)
