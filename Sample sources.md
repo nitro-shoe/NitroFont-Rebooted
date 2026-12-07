@@ -1,6 +1,7 @@
 Sample sources:
 - 90's Retro Vintage NEO (Yingchun Soul)
 - Airfont 320 U (aka A320U) (Milton Paredes)
+- Airfont 330 (Milton Paredes)
 - Airfont 340 (Milton Paredes)
 - Airfont 380 (Milton Paredes)
 - Aspirin DX (Yingchun Soul)
@@ -43,6 +44,7 @@ Sample sources:
 - SumterVox 3.0/3.3 (Roe_2012, gtrxAC, Romphonix Club)
 - Super Mario 64 (OnuteWORLD Server)
 - Super Princess Peach (Akira Fujiwara)
+- Yamaha Tyros 4 (Milton Paredes)
 
 Older versions of this soundfont also used samples from:
 - Airfont 330 (Milton Paredes)
